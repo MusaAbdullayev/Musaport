@@ -1,0 +1,11 @@
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\bin\Debug\net8.0\asanrezerv.DAL.deps.json
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\bin\Debug\net8.0\asanrezerv.DAL.dll
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\bin\Debug\net8.0\asanrezerv.DAL.pdb
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\obj\Debug\net8.0\asanrezerv.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\obj\Debug\net8.0\asanrezerv.DAL.AssemblyInfoInputs.cache
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\obj\Debug\net8.0\asanrezerv.DAL.AssemblyInfo.cs
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\obj\Debug\net8.0\asanrezerv.DAL.csproj.CoreCompileInputs.cache
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\obj\Debug\net8.0\asanrezerv.DAL.dll
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\obj\Debug\net8.0\refint\asanrezerv.DAL.dll
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\obj\Debug\net8.0\asanrezerv.DAL.pdb
+C:\Users\musa.abdullayev\Desktop\asanrezerv\WebApplication1\asanrezerv.DAL\obj\Debug\net8.0\ref\asanrezerv.DAL.dll
